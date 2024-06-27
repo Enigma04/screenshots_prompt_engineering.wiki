@@ -1,17 +1,16 @@
 Here are all the screenshots that can be referenced to our research.
 
 
-<img width="686" alt="Screenshot 2024-06-10 at 7 03 57 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/e79f2eb7-ef68-4e7c-9635-980136e84de8">
-<img width="849" alt="Screenshot 2024-06-10 at 7 04 04 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/a0e11d50-bc1b-47cb-a758-0802d65adf41">
-<img width="888" alt="Screenshot 2024-06-10 at 7 14 25 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/ae77d059-ec62-49d2-b1ad-eb77db06b8e1">
-<img width="972" alt="Screenshot 2024-06-10 at 7 15 57 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/727c3787-1dfc-4666-9acb-a27711060d10">
-<img width="837" alt="Screenshot 2024-06-10 at 7 19 11 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/dc7d5ceb-9dd3-4d97-887a-39d0b19a8b4a">
-<img width="910" alt="Screenshot 2024-06-10 at 8 13 55 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/0d2b5ffa-254e-4334-9478-14caeed44625">
-![Screenshot 2024-06-11 at 7 21 04 
-<img width="916" alt="Screenshot 2024-06-10 at 7 00 05 PM" src="https://github.com/En
-<img width="847" alt="Screenshot 2024-06-10 at 6 51 05 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/8317e21c-624b-4969-be34-fcb1cc71b4b6">
-igma04/screenshots_prompt_engineering/assets/32870564/c6d2a84d-3402-4fe7-b9c3-88fed54e70e0">
-<img widt
-<img width="832" alt="Screenshot 2024-06-07 at 3 34 54 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/3b3ca5f6-4d8d-444b-a4e7-b09d28431da1">
-h="870" alt="Screenshot 2024-06-10 at 7 03 39 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/f9395295-02f6-4708-989a-b47e09d0745d">
-PM](https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/0edaf132-a22d-4e5d-b2ac-b9b578718701)
+
+<img width="910" alt="Screenshot 2024-06-10 at 8 13 55 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/a239e59e-35e7-49f7-8947-02c3c4025e83">
+![Screenshot 2024-06-11 at 7 21 04 PM](https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/7fab8564-6269-4238-9f0c-57fb25d4020b)
+<img width="686" alt="Screenshot 2024-06-10 at 7 03 57 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/690e96e5-f28e-47cd-8fa8-8ee09dd3ca06">
+<img width="849" alt="Screenshot 2024-06-10 at 7 04 04 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/a427a425-ffdd-4e12-bd36-b37cab04a45b">
+<img width="888" alt="Screenshot 2024-06-10 at 7 14 25 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/178c18c8-ed5e-429f-b899-7f6b48670e9f">
+<img width="972" alt="Screenshot 2024-06-10 at 7 15 57 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/a2ba7679-547b-49a9-9644-02e0e3094d35">
+<img width="837" alt="Screenshot 2024-06-10 at 7 19 11 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/84327970-124b-4d2b-8baa-817f1cb79fcb">
+<img width="847" alt="Screenshot 2024-06-10 at 6 51 05 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/939ac14b-9ac6-4381-8779-27a6694a2642">
+<img width="916" alt="Screenshot 2024-06-10 at 7 00 05 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/b95df7ca-0619-4d54-b1b0-195f3aefc983">
+<img width="870" alt="Screenshot 2024-06-10 at 7 03 39 PM" src="https://git
+<img width="832" alt="Screenshot 2024-06-07 at 3 34 54 PM" src="https://github.com/Enigma04/screenshots_prompt_engineering/assets/32870564/ba34d59e-2c3e-4e9a-a254-768ba3f3c5d3">
+hub.com/Enigma04/screenshots_prompt_engineering/assets/32870564/1e55aae6-5a02-44f8-a98e-33bb0a029b5b">
